@@ -1,4 +1,4 @@
-# Final Project Submission - Emotion Detector Application
+# Final Project
 
 ## 📌 Project Overview
 This project is an Emotion Detection web application that analyzes user input text and identifies emotions such as joy, sadness, anger, fear, and disgust using IBM Watson Natural Language Understanding API.
